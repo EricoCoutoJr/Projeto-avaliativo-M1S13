@@ -1,8 +1,8 @@
 # Análise Exploratória de Dados de Recursos Humanos (Esquema HR - FreeSQL)
 
-**Aluno:** [Seu Nome Completo]  
+**Aluno:** Erico Couto Jr 
 **Turma:** Visualização de Dados e Business Intelligence [T4] — Módulo 1 (Semana 13)  
-
+git push origin main
 ---
 
 ## 1. Objetivo do Projeto
