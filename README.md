@@ -1,13 +1,14 @@
 # Análise Exploratória de Dados de Recursos Humanos (Esquema HR - FreeSQL)
 
-**Aluno:** Erico Couto Jr 
-**Turma:** Visualização de Dados e Business Intelligence [T4] — Módulo 1 (Semana 13)  
-git push origin main
----
+## **Aluno:** Erico Couto Jr
+
+## **Turma:** Visualização de Dados e Business Intelligence [T4] — Módulo 1 (Semana 13)
+
+## git push origin main
 
 ## 1. Objetivo do Projeto
 
-Realizar a extração, organização e Análise Exploratória de Dados (EDA) da base de Recursos Humanos (`HR`) disponível no ambiente **FreeSQL**. O projeto busca responder a demandas de negócio da área de RH referentes à distribuição salarial, comparação entre cargos e departamentos, identificação de valores atípicos (*outliers*) e padrões de remuneração por localização geográfica.
+Realizar a extração, organização e Análise Exploratória de Dados (EDA) da base de Recursos Humanos (`HR`) disponível no ambiente **FreeSQL**. O projeto busca responder a demandas de negócio da área de RH referentes à distribuição salarial, comparação entre cargos e departamentos, identificação de valores atípicos (_outliers_) e padrões de remuneração por localização geográfica.
 
 ---
 
@@ -29,11 +30,11 @@ flowchart LR
 
 Para construir as análises, foram utilizadas cinco tabelas principais do esquema `HR`:
 
-* **`HR.EMPLOYEES`**: Tabela central contendo dados cadastrais, cargo (`JOB_ID`), departamento (`DEPARTMENT_ID`) e remuneração (`SALARY`) dos colaboradores.
-* **`HR.DEPARTMENTS`**: Contém os nomes dos departamentos (`DEPARTMENT_NAME`) e o vínculo com sua localização (`LOCATION_ID`).
-* **`HR.JOBS`**: Apresenta a descrição dos cargos (`JOB_TITLE`) e as faixas salariais previstas (`MIN_SALARY` e `MAX_SALARY`).
-* **`HR.LOCATIONS`**: Armazena cidades (`CITY`), estados/províncias (`STATE_PROVINCE`) e o código do país (`COUNTRY_ID`).
-* **`HR.COUNTRIES` e `HR.REGIONS`**: Relacionam os países (`COUNTRY_NAME`) às suas respectivas macrorregiões globais (`REGION_NAME`).
+- **`HR.EMPLOYEES`**: Tabela central contendo dados cadastrais, cargo (`JOB_ID`), departamento (`DEPARTMENT_ID`) e remuneração (`SALARY`) dos colaboradores.
+- **`HR.DEPARTMENTS`**: Contém os nomes dos departamentos (`DEPARTMENT_NAME`) e o vínculo com sua localização (`LOCATION_ID`).
+- **`HR.JOBS`**: Apresenta a descrição dos cargos (`JOB_TITLE`) e as faixas salariais previstas (`MIN_SALARY` e `MAX_SALARY`).
+- **`HR.LOCATIONS`**: Armazena cidades (`CITY`), estados/províncias (`STATE_PROVINCE`) e o código do país (`COUNTRY_ID`).
+- **`HR.COUNTRIES` e `HR.REGIONS`**: Relacionam os países (`COUNTRY_NAME`) às suas respectivas macrorregiões globais (`REGION_NAME`).
 
 ### Diagrama de Conexões das Tabelas (MER)
 
@@ -95,13 +96,14 @@ erDiagram
 ## 5. Explicação da Análise em Python e Como Executar
 
 O script `analise_hr.py` realiza:
+
 1. Leitura e padronização dos arquivos `dados/query_01.csv` e `dados/query_02.csv`.
 2. Cálculo de estatísticas descritivas (contagem, média, mediana, valor mínimo e valor máximo) no escopo geral, por departamento, por cargo e por região.
-3. Identificação estatística de *outliers* pelo método do Intervalo Interquartil (IQR).
+3. Identificação estatística de _outliers_ pelo método do Intervalo Interquartil (IQR).
 4. Geração de três gráficos salvos na pasta `graficos/`:
-   * `01_histograma_salarios.png`: Distribuição de frequência dos salários.
-   * `02_boxplot_departamento.png`: Comparação de dispersão, medianas e *outliers* por departamento.
-   * `03_boxplot_regiao.png`: Comparação salarial entre regiões geográficas.
+   - `01_histograma_salarios.png`: Distribuição de frequência dos salários.
+   - `02_boxplot_departamento.png`: Comparação de dispersão, medianas e _outliers_ por departamento.
+   - `03_boxplot_regiao.png`: Comparação salarial entre regiões geográficas.
 
 ### Pré-requisitos e Execução
 
@@ -123,17 +125,17 @@ O script `analise_hr.py` realiza:
 
 ## 6. Principais Resultados e Insights Obtidos
 
-*(Preencha os valores exatos abaixo após rodar `python analise_hr.py` com seus CSVs exportados do FreeSQL)*
+_(Preencha os valores exatos abaixo após rodar `python analise_hr.py` com seus CSVs exportados do FreeSQL)_
 
-* **Assimetria Salarial (Média vs. Mediana):** A comparação entre a média geral (`[INSERIR VALOR]`) e a mediana (`[INSERIR VALOR]`) evidencia se a folha salarial é puxada para cima por cargos executivos de alta remuneração.
-* **Integridade Referencial (`LEFT JOIN`):** O uso de `LEFT JOIN` permite identificar colaboradores sem departamento ou localização atribuída (`Sem Departamento` / `Sem Região`), apontando necessidade de saneamento cadastral no RH.
-* **Dispersão por Setor e Região:** Os *boxplots* demonstram diferenças na amplitude salarial entre departamentos operacionais e áreas executivas/comerciais, bem como a concentração de colaboradores por macrorregião.
-* **Outliers:** A análise via IQR destaca os registros com salários acima do limite superior (`[INSERIR VALOR]`), correspondentes aos níveis de diretoria/presidência da base `HR`.
+- **Assimetria Salarial (Média vs. Mediana):** A comparação entre a média geral (`[INSERIR VALOR]`) e a mediana (`[INSERIR VALOR]`) evidencia se a folha salarial é puxada para cima por cargos executivos de alta remuneração.
+- **Integridade Referencial (`LEFT JOIN`):** O uso de `LEFT JOIN` permite identificar colaboradores sem departamento ou localização atribuída (`Sem Departamento` / `Sem Região`), apontando necessidade de saneamento cadastral no RH.
+- **Dispersão por Setor e Região:** Os _boxplots_ demonstram diferenças na amplitude salarial entre departamentos operacionais e áreas executivas/comerciais, bem como a concentração de colaboradores por macrorregião.
+- **Outliers:** A análise via IQR destaca os registros com salários acima do limite superior (`[INSERIR VALOR]`), correspondentes aos níveis de diretoria/presidência da base `HR`.
 
 ---
 
 ## 7. Sugestões de Melhoria para Futuras Versões
 
-* Conectar o Python diretamente ao banco Oracle/FreeSQL via driver (`oracledb`) para automatizar a extração sem exportação manual de CSV.
-* Cruzar o salário atual (`SALARY`) com o tempo de casa (`HIRE_DATE`) e o histórico de cargos (`HR.JOB_HISTORY`) para avaliar progressão de carreira.
-* Construir um dashboard interativo (ex.: Streamlit ou Power BI) para filtros dinâmicos por país, cidade e cargo.
+- Conectar o Python diretamente ao banco Oracle/FreeSQL via driver (`oracledb`) para automatizar a extração sem exportação manual de CSV.
+- Cruzar o salário atual (`SALARY`) com o tempo de casa (`HIRE_DATE`) e o histórico de cargos (`HR.JOB_HISTORY`) para avaliar progressão de carreira.
+- Construir um dashboard interativo (ex.: Streamlit ou Power BI) para filtros dinâmicos por país, cidade e cargo.
