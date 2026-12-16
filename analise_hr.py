@@ -3,6 +3,8 @@ import warnings
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
 
 # Silencia o aviso interno de compatibilidade entre versões antigas do Seaborn e Pandas
 warnings.filterwarnings("ignore", message=".*use_inf_as_na.*", category=FutureWarning)
