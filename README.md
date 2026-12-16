@@ -127,10 +127,10 @@ O script `analise_hr.py` realiza:
 
 _(Preencha os valores exatos abaixo após rodar `python analise_hr.py` com seus CSVs exportados do FreeSQL)_
 
-- **Assimetria Salarial (Média vs. Mediana):** A comparação entre a média geral (`6461.83`) e a mediana (`6200.0`) evidencia se a folha salarial é puxada para cima por cargos executivos de alta remuneração.
+- **Assimetria Salarial (Média vs. Mediana):** A comparação entre a média geral (`[INSERIR VALOR]`) e a mediana (`[INSERIR VALOR]`) evidencia se a folha salarial é puxada para cima por cargos executivos de alta remuneração.
 - **Integridade Referencial (`LEFT JOIN`):** O uso de `LEFT JOIN` permite identificar colaboradores sem departamento ou localização atribuída (`Sem Departamento` / `Sem Região`), apontando necessidade de saneamento cadastral no RH.
 - **Dispersão por Setor e Região:** Os _boxplots_ demonstram diferenças na amplitude salarial entre departamentos operacionais e áreas executivas/comerciais, bem como a concentração de colaboradores por macrorregião.
-- **Outliers:** A análise via IQR destaca os registros com salários acima do limite superior (`17600.00`), correspondentes aos níveis de diretoria/presidência da base `HR`.
+- **Outliers:** A análise via IQR destaca os registros com salários acima do limite superior (`[INSERIR VALOR]`), correspondentes aos níveis de diretoria/presidência da base `HR`.
 
 ---
 
