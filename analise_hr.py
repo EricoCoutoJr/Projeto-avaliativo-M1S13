@@ -4,6 +4,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import sys
+
+# Configurações de exibição do Pandas
 sys.stdout.reconfigure(encoding='utf-8')
 
 # Silencia o aviso interno de compatibilidade entre versões antigas do Seaborn e Pandas
